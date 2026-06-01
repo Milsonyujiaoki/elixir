@@ -1,0 +1,82 @@
+O elixir é uma linguagem criada por um brasileiro, José Valim -- v1 2011, lts 2014
+
+Elixir foi criada para resolver um problema que José Valim observava em aplicações web modernas:
+
+Como construir sistemas que aproveitem múltiplos núcleos, milhares de conexões simultâneas e alta disponibilidade sem tornar o código extremamente complexo?
+
+A resposta encontrada não foi criar uma VM nova.
+
+Foi construir uma linguagem moderna sobre uma tecnologia já comprovada:
+
+BEAM
+A máquina virtual do ecossistema Erlang.
+
+Antes de Entender Elixir, Entenda Erlang
+
+Elixir é inseparável de Erlang.
+
+Erlang Official Website
+
+Erlang foi criada na década de 1980 pela:
+
+Ericsson
+
+O problema da Ericsson era:
+
+Centrais telefônicas
+│
+├── Não podem parar
+├── Precisam lidar com milhões de conexões
+├── Precisam sobreviver a falhas
+└── Precisam funcionar por anos
+
+Uma queda de poucos minutos significava prejuízos enormes.
+
+Assim surgiu Erlang.
+
+A Filosofia de Erlang
+
+Enquanto a maioria das linguagens pergunta:
+
+Como evitar falhas?
+
+Erlang pergunta:
+
+Como sobreviver às falhas?
+
+Daí surge um conceito famoso:
+
+Let it crash.
+
+O Problema que Elixir Resolve
+
+José Valim admirava Erlang.
+
+Mas via problemas:
+
+Sintaxe pouco amigável
+Curva de aprendizado elevada
+Ferramentas antigas
+Pouca produtividade para web
+
+Elixir surgiu para oferecer:
+
+Poder do Erlang
++
+Sintaxe moderna
++
+Produtividade semelhante a Ruby
+Tipo de Linguagem
+Compilada
+
+Elixir é compilada para bytecode da BEAM.
+
+Fluxo:
+
+Código Elixir
+      ↓
+Compilador Elixir
+      ↓
+Bytecode BEAM
+      ↓
+Máquina Virtual Erlang
